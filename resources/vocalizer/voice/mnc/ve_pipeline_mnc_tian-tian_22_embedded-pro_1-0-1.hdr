@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<NUANCE>
+<VERSION>NUAN_1.0</VERSION>
+<HEADER>
+  <BROKERSTRING>pipeline/Chinese Mandarin/tian-tian/22/embedded-pro/1.0.1/text/pcm</BROKERSTRING>
+  <PRIORITY>5111</PRIORITY>
+  <PARAMETERS>
+    <language>Chinese Mandarin</language>
+    <langcode>MNC</langcode>
+    <langietf>zh-CN</langietf>
+    <langversion>10.0.6</langversion>
+    <voice>Tian-Tian</voice>
+    <voiceversion>1.0.0</voiceversion>
+    <vopversion>1.0.1</vopversion>
+    <gender>Female</gender>
+    <age>Adult</age>
+    <fecfg>cfg4</fecfg>
+    <voiceml>no</voiceml>
+    <mlset>mnc,enu</mlset>
+    <extclccfg>enu+*=clc/enu/cfg3</extclccfg>
+    <extraesclang>enu</extraesclang>
+    <noclmset>enu,eng</noclmset>
+    <datapackagename>mnc/tian-tian/embedded-pro/1-0-1</datapackagename>
+    <fedataprefix></fedataprefix>
+    <feextcfgdataprefix></feextcfgdataprefix>
+    <fedatapackaging>clc</fedatapackaging>
+    <fevoice>Tian-Tian</fevoice>
+    <frequencyhz>22050</frequencyhz>
+    <bet3type>mrcc</bet3type>
+    <voicemodel>bet3</voicemodel>
+    <voiceoperatingpoint>embedded-pro</voiceoperatingpoint>
+    <reduction>bet3</reduction>
+    <coder></coder>
+    <bitrate></bitrate>
+    <overheadframes></overheadframes>
+    <audiooutputmimetype>audio/L16;rate=22050</audiooutputmimetype>
+    <audiooutputsamplebits>16</audiooutputsamplebits>
+    <tokentnnumframesinblock>50</tokentnnumframesinblock>
+    <nlucompatvc6be>yes</nlucompatvc6be>
+    <compatstrongbnd>no</compatstrongbnd>
+    <tnpausedurnormal>300</tnpausedurnormal>
+    <waitfactor>3</waitfactor>
+    <spaceInPYT>yes</spaceInPYT>    
+  </PARAMETERS>
+  <OBJECTS>
+    <AUDIOFETCHER>audiofetch</AUDIOFETCHER>
+    <DCTEG>dcteg</DCTEG>
+    <DOMAINMNGR>domain_mngr</DOMAINMNGR>
+    <FE_DCTLKP>fe/fe_dctlkp</FE_DCTLKP>
+    <FE_DEPES>fe/fe_depes</FE_DEPES>
+    <FE_UDWL>fe/fe_udwl</FE_UDWL>
+    <INET>inetspi</INET>
+    <PHONMAP>phonmap</PHONMAP>
+  </OBJECTS>
+  <COMPONENTS>
+    <COMPONENT>xcoder</COMPONENT>
+    <COMPONENT>ttt/tbm</COMPONENT>
+    <COMPONENT>ttt/re</COMPONENT>
+    <COMPONENT>pp/text_parser</COMPONENT>
+    <COMPONENT>pp/sent_parser</COMPONENT>
+    <COMPONENT>pp/word_parser</COMPONENT>
+    <COMPONENT>fe/fe_lid</COMPONENT>
+    <COMPONENT>fe/fe_voice_switch</COMPONENT>
+    <COMPONENT>fe/fe_clcml</COMPONENT>
+    <COMPONENT>fe/fe_sprop</COMPONENT>
+    <COMPONENT>fe/fe_initlingdb</COMPONENT>
+    <COMPONENT>fe/fe_promptorth</COMPONENT>
+    <COMPONENT>fe/tokentn</COMPONENT>
+    <COMPONENT>fe/fe_abbrtn</COMPONENT>
+    <COMPONENT>fe/fe_puncsptn</COMPONENT>
+    <COMPONENT>fe/fe_oneword</COMPONENT>
+    <COMPONENT>fe/fe_pos</COMPONENT>
+    <COMPONENT>fe/fe_hmogrph</COMPONENT>
+    <COMPONENT>fe/fe_pw</COMPONENT>
+    <COMPONENT>fe/fe_phrasing</COMPONENT>
+    <COMPONENT>fe/fe_normout</COMPONENT>
+    <COMPONENT>fe/fe_prmfx</COMPONENT>
+    <COMPONENT>fe/fe_prompt</COMPONENT>
+    <COMPONENT>fe/fe_global</COMPONENT>
+    <COMPONENT>fe/be_adapt</COMPONENT>
+    <COMPONENT>select/bet3</COMPONENT>
+    <COMPONENT>synth/bet3</COMPONENT>
+    <COMPONENT>audioinserter</COMPONENT>
+    <COMPONENT>phonmap/mrk</COMPONENT>
+    <COMPONENT>xcoder/mrksync</COMPONENT>
+  </COMPONENTS>
+  <RESOURCES>
+    <!-- The next entries specify default broker strings for the user dictionary resources, once language specific and once voice specific -->
+    <RESOURCE content-type="application/edct-bin-dictionary;loader=broker">
+      userdct/mnc
+    </RESOURCE>
+    <RESOURCE content-type="application/edct-bin-dictionary;loader=broker">
+      userdct/mnc/tian-tian
+    </RESOURCE>
+
+    <!-- The next entries specify default broker strings tuning resources if available -->
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </RESOURCES>
+</HEADER>
+</NUANCE>

@@ -1,0 +1,36 @@
+# 本地设置、日志与缓存
+settings.json*
+reader.log*
+*.log
+*.tmp
+*.pdb
+__pycache__/
+*.pyc
+.env
+.env.*
+
+# 本地开发工具配置
+AGENTS.md
+CLAUDE.md
+GEMINI.md
+.codex/
+.claude/
+.vscode/
+.idea/
+docs/*记录.md
+docs/*交接.md
+
+# 测试生成物与外部样本
+tests/*.exe
+tests/*.exe.config
+tests/*.wav
+tests/fixtures/
+tests/data/
+tests/screenshots/
+
+# 临时分发包；OCR 的 Python 标准库压缩包属于运行资源
+*.zip
+*.7z
+!ocr/runtime/**/*.zip
+
+# VoiceOver++.exe、ocr 和 resources 中的运行文件纳入版本管理。

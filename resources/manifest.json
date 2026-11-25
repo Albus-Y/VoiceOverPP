@@ -1,0 +1,262 @@
+{
+  "version": "1.4.0",
+  "voices": [
+    "Ting-Ting",
+    "Tian-Tian",
+    "Yu-Shu",
+    "Li-Mu",
+    "Samantha",
+    "Susan",
+    "Tom",
+    "Ava",
+    "Daniel",
+    "Kate"
+  ],
+  "files": [
+    {
+      "path": "resources/sonic/sonic.dll",
+      "bytes": 92672,
+      "sha256": "76cbfa9fa8ce5ca4678023f80b0e65d012cfbeb0f6ae21b94dc6569e8544d9b6"
+    },
+    {
+      "path": "resources/vocalizer/common/clm.dat",
+      "bytes": 3174184,
+      "sha256": "49b83b6f8b1152568e845c2c6e9badb9dc29fc7e035003aac2616eed2426a0e9"
+    },
+    {
+      "path": "resources/vocalizer/common/lid.dat",
+      "bytes": 1102080,
+      "sha256": "6d7c3580ed88d1dc9616a1f956e70e36fc522ce86a34e2d4d501c1dd4ead96e0"
+    },
+    {
+      "path": "resources/vocalizer/common/synth_med_fxd_bet3f22.dat",
+      "bytes": 21412,
+      "sha256": "f5417a45bf67f1d62fd07960337e9c64e0917c28bf0731eba9d048cf7afcc835"
+    },
+    {
+      "path": "resources/vocalizer/common/sysdct.dat",
+      "bytes": 113128,
+      "sha256": "6191cfabacdc3d30de86b699781d58ec311ab56bf470d6cde56fcd93f7408a46"
+    },
+    {
+      "path": "resources/vocalizer/libs/msvcr110.dll",
+      "bytes": 875472,
+      "sha256": "b30160e759115e24425b9bcdf606ef6ebce4657487525ede7f1ac40b90ff7e49"
+    },
+    {
+      "path": "resources/vocalizer/libs/nuan_platform.dll",
+      "bytes": 103936,
+      "sha256": "8b55d4142390eb8b15394de0bf7eb1b1fdfb12bccdc6f1562effe6fd64683f36"
+    },
+    {
+      "path": "resources/vocalizer/libs/ve.dll",
+      "bytes": 3656704,
+      "sha256": "50578edd61c97b314e068556f09f20f4cf0ca533310536b901dc2e742d616df4"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/clc_eng_cfg1.dat",
+      "bytes": 788314,
+      "sha256": "93f8a8b9b6317e96077b8272564f85b7c53ff663e07c4620ab1d1fc0d30538e5"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/clc_eng_cfg3.dat",
+      "bytes": 5709527,
+      "sha256": "47c5603078c6370d7fca110ef4d08571e5162c0cd8e0e54de94e15505e63696c"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/clc_eng_daniel_cfg1.dat",
+      "bytes": 17931,
+      "sha256": "fa8bdd0810ab3d2598e8f4c9f57aa471a1405656865b6879f361df28656be9b8"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/clc_eng_kate_cfg1.dat",
+      "bytes": 24392,
+      "sha256": "367ae6ae3b2fe293b377f45bd7a5d19ab70eda5b5543f83686f6b5e40fc74049"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/select_daniel_bet3f22.dat",
+      "bytes": 1168152,
+      "sha256": "37e0a39c21840e293caa9c8d6979a604efda302a75e67ae58f2ae6aa6ef3c270"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/components/select_kate_bet3f22.dat",
+      "bytes": 438864,
+      "sha256": "fcaea1c103a85e59e39875126db792431170ec1386895c78ccf7b136f06ecfe5"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/ve/ve_pipeline_eng_daniel_22_bet3.hdr",
+      "bytes": 3447,
+      "sha256": "c769c917471d9c4aa401e3ad96733f15c6685e1548536ccfd8bdd6b2beb8cb96"
+    },
+    {
+      "path": "resources/vocalizer/voice/eng/speech/ve/ve_pipeline_eng_kate_22_bet3.hdr",
+      "bytes": 3560,
+      "sha256": "1efb0572849587ca6b116446c9bc7491c36b53a0a32996f1758ca62aa1f429b9"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_ava_cfg3.dat",
+      "bytes": 24138,
+      "sha256": "5d1104b068ff385188a00e419166f0aec01ea8413d8ecfd0ebc7582396d73bac"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_cfg1.dat",
+      "bytes": 857734,
+      "sha256": "60e5f968f68e65d5c0627b2554caa4c801308b665dcad3d869beff3f9d65aafd"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_cfg3.dat",
+      "bytes": 4343773,
+      "sha256": "64664f38cd4366e8189b2e4d9b36c04881899af8794a1e127f2eb3ffacb46bbf"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_cfg4.dat",
+      "bytes": 10476679,
+      "sha256": "17023e8fd69af7642fd3aad22b64292c82a5cc9a402cbbbbbbcb02d52c90e17a"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_mpthreevadml.dat",
+      "bytes": 2303158,
+      "sha256": "9fd6fdbffc4e0f0aa00fa4528de914ab1bc4a72c7f6ade0dea8cd82fbc0583c5"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_samantha_cfg1.dat",
+      "bytes": 27419,
+      "sha256": "ecdcf53194300f5d3dfd4cb30cd550928803539b530053f6038002099af2572b"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_susan_cfg1.dat",
+      "bytes": 33744,
+      "sha256": "b211f7355130a95e0c067d64de7b189b2b6174fd45df9909d19dd795982e74e2"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/clc_enu_tom_cfg1.dat",
+      "bytes": 24188,
+      "sha256": "990e76d88b75bc5867a694b430e7896694bc1d805d7f22f7891f582d92eb0df4"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/select_ava_bet3f22.dat",
+      "bytes": 574288,
+      "sha256": "f0317ece5a52edf007ab1c62f76feb4fba28e9644ff9e49b3136fd3f84266b2c"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/select_samantha_bet3f22.dat",
+      "bytes": 691012,
+      "sha256": "e20aee3577be7b3ede589ec2781828c1d666f5b7ee28f446eea06d08fe93605f"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/select_susan_bet3f22.dat",
+      "bytes": 462688,
+      "sha256": "77e157d70b7a2c6101c46e169a9f4f8107df54ebeaf8b418f5a9636ace63d357"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/components/select_tom_bet3f22.dat",
+      "bytes": 802084,
+      "sha256": "d088ad1d4fc5cd8eca9a8bbff6cce92aaae4bd539a1f9b7070141f0ee1ab5770"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/ve/ve_pipeline_enu_ava_22_bet3.hdr",
+      "bytes": 2804,
+      "sha256": "2218db0c8b68ba6331ac95def220c03e562d05e68743a0133ef54e2d95499e67"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/ve/ve_pipeline_enu_samantha_22_bet3.hdr",
+      "bytes": 3597,
+      "sha256": "ca003642926bb50d0a00cd5a5629e20533b9c502998e8898b396e341df46df3d"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/ve/ve_pipeline_enu_susan_22_bet3.hdr",
+      "bytes": 3704,
+      "sha256": "8702b0c76552d3abe7f27dd35ce81e3b1d38b896792d228fb31c9f127e949f5d"
+    },
+    {
+      "path": "resources/vocalizer/voice/enu/speech/ve/ve_pipeline_enu_tom_22_bet3.hdr",
+      "bytes": 3694,
+      "sha256": "e893e3bcd2eb9db7d0c4f64e818f542c2a4d2defbba8f73c8f355f87edb29f38"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/clc_mnc_cfg1.dat",
+      "bytes": 1747844,
+      "sha256": "5e99c5d8129d9b3509777da0d8106b689f15aa0f760119bf3f7af418e248fd48"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/clc_mnc_cfg4.dat",
+      "bytes": 12349122,
+      "sha256": "39e4594ee22ff4ac054bb6ef4d6371cd722d5d71d7a712674ac7aa0d8d78e137"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/clc_mnc_li-mu_cfg4.dat",
+      "bytes": 56018,
+      "sha256": "96b11009ae81297062a06faf9ae1741e4682a1a4f0fe0a0425484110fafd8d47"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/clc_mnc_ting-ting_cfg1.dat",
+      "bytes": 37154,
+      "sha256": "167e4ec12a46bbed921422a898d8c2e8954737607a9c55a69ecb81dc0a01579f"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/clc_mnc_yu-shu_cfg4.dat",
+      "bytes": 56020,
+      "sha256": "033218d9d21f0199aa02aa4f784f3d4602a76160501dce7635dd93e03d7f5043"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/mnc_tian-tian_embedded-pro_1-0-1.dat",
+      "bytes": 17226307,
+      "sha256": "7c57af4c6bfc117995a3e3f5f0df7c4794ecbe0e4ddae32aa6b000475f4904e1"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/rlst_yosemite_cusfe_mnc.dat",
+      "bytes": 1895172,
+      "sha256": "6097766183673cb8862b7ce697d224a9bbf1db090f200957e7b694375b3088c7"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/rlst_yosemite_set_mnc.dat",
+      "bytes": 50465,
+      "sha256": "be115a63772087a596c5cc74722dd3ce803eee2f5286d7e392bc5750b631ae08"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/rlst_yosemite_set1_mnc.dat",
+      "bytes": 1896908,
+      "sha256": "b3c628e26f263d39527999a3cdc2a02587c564b768df0fdb72260c81c838baa6"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/select_li-mu_bet3f22.dat",
+      "bytes": 966340,
+      "sha256": "71fd3ec510c7e04d015ea9c808c5c5e8551700452709c280fa2f3173504f1cd8"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/select_ting-ting_bet3f22.dat",
+      "bytes": 1550620,
+      "sha256": "a39e11a0d81e0046f3631b0904d8a6c0bb17d0f3487b56b9b1b6ce46f892bc04"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/select_yu-shu_bet3f22.dat",
+      "bytes": 934996,
+      "sha256": "48734af138f3ec33d61a2bcc9626a28a60aec6d2794afb483d06fac870e8ecb0"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/udct_yosemite_set1_mnc.dat",
+      "bytes": 469,
+      "sha256": "ab6776d7aa242de9460d2d4ab07b07789c4dcedea2b1e88ea06c2cbd78af38af"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/ve_pipeline_mnc_li-mu_22_compact.hdr",
+      "bytes": 3255,
+      "sha256": "fb49cefb20d3d832941fce21c6ce889bbebbaf9337fe05ac08263886ed517aff"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/ve_pipeline_mnc_tian-tian_22_embedded-pro_1-0-1.hdr",
+      "bytes": 3694,
+      "sha256": "291caf69b1dd11224a6d598829e87f06bb225b2fa5081f26843fff3fa47f9c33"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/ve_pipeline_mnc_ting-ting_22_compact.hdr",
+      "bytes": 3375,
+      "sha256": "c8a5136271c8f4028778d0a35fd265466a31271126e9dd834333fb8fb61d40d6"
+    },
+    {
+      "path": "resources/vocalizer/voice/mnc/ve_pipeline_mnc_yu-shu_22_compact.hdr",
+      "bytes": 3260,
+      "sha256": "30a56de46e06183b713dfd913434967aa6757fbe684635c2238261445b05e639"
+    }
+  ]
+}

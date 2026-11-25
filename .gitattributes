@@ -1,0 +1,12 @@
+* text=auto
+*.cs text eol=crlf
+*.ps1 text eol=crlf
+*.md text eol=lf
+*.json text eol=lf
+*.exe binary
+*.dll binary
+*.dat binary
+*.hdr binary
+# Runtime source/configuration is distributed byte-for-byte and covered by SHA-256.
+ocr/** -text -whitespace
+licenses/ocr/** -text -whitespace
