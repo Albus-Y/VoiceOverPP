@@ -1,4 +1,4 @@
-# 仅查询已有系统组件，不安装 SDK 或更改环境。
+﻿# 仅查询已有系统组件，不安装 SDK 或更改环境。
 $readerWinMetadata = Join-Path $env:WINDIR 'System32\WinMetadata'
 $readerOcrReferences = @('Foundation','Media','Globalization','Graphics','Storage','Data' | ForEach-Object {
     Join-Path $readerWinMetadata "Windows.$_.winmd"

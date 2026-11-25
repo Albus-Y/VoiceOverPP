@@ -29,6 +29,7 @@ tests/data/
 tests/screenshots/
 
 # 临时分发包；OCR 的 Python 标准库压缩包属于运行资源
+/dist/
 *.zip
 *.7z
 !ocr/runtime/**/*.zip

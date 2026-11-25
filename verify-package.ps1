@@ -1,5 +1,6 @@
+﻿param([string]$PackageRoot=$PSScriptRoot)
 $ErrorActionPreference='Stop'
-$readerRoot=$PSScriptRoot
+$readerRoot=(Get-Item -LiteralPath $PackageRoot).FullName.TrimEnd([IO.Path]::DirectorySeparatorChar)
 if(-not (Test-Path -LiteralPath (Join-Path $readerRoot 'help/shortcuts.html') -PathType Leaf)) {throw '缺少本地按键帮助'}
 foreach($readerApplication in @('VoiceOver++.exe')) {
     if(-not (Test-Path -LiteralPath (Join-Path $readerRoot $readerApplication) -PathType Leaf)) {throw "缺少程序：$readerApplication"}

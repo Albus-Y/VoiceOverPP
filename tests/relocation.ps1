@@ -1,13 +1,24 @@
-param([switch]$SkipDesktopCapture)
+﻿param([switch]$SkipDesktopCapture,[string]$PackageArchive)
 $ErrorActionPreference='Stop'
 $readerRoot=Split-Path -Parent $PSScriptRoot
 $readerDestination=Join-Path $env:TEMP ('持续朗读 独立验证 '+[Guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $readerDestination | Out-Null
+if($PackageArchive) {
+    $readerArchive=(Get-Item -LiteralPath $PackageArchive).FullName
+    Add-Type -AssemblyName System.IO.Compression.FileSystem
+    [IO.Compression.ZipFile]::ExtractToDirectory($readerArchive,$readerDestination)
+    $readerTopLevel=@(Get-ChildItem -LiteralPath $readerDestination -Force)
+    if($readerTopLevel.Count -ne 1 -or -not $readerTopLevel[0].PSIsContainer -or $readerTopLevel[0].Name -ne 'VoiceOverPP') {throw '发行包必须只包含 VoiceOverPP 顶层目录'}
+    $readerDestination=Join-Path $readerDestination 'VoiceOverPP'
+    if(Test-Path -LiteralPath (Join-Path $readerDestination 'settings.json')) {throw '发行包不得携带个人设置'}
+    & (Join-Path $readerRoot 'verify-package.ps1') -PackageRoot $readerDestination
+} else {
 Copy-Item -LiteralPath (Join-Path $readerRoot 'resources') -Destination $readerDestination -Recurse
 Copy-Item -LiteralPath (Join-Path $readerRoot 'ocr') -Destination $readerDestination -Recurse
 Copy-Item -LiteralPath (Join-Path $readerRoot 'help') -Destination $readerDestination -Recurse
 Copy-Item -LiteralPath (Join-Path $readerRoot 'VoiceOver++.exe') -Destination $readerDestination
 Copy-Item -LiteralPath (Join-Path $readerRoot 'VoiceOver++.exe.config') -Destination $readerDestination
+}
 $readerCompiler=Join-Path $env:WINDIR 'Microsoft.NET\Framework\v4.0.30319\csc.exe'
 & $readerCompiler /nologo /target:exe /platform:x86 /utf8output /codepage:65001 /reference:System.Runtime.Serialization.dll "/out:$(Join-Path $readerDestination 'PackageProbe.exe')" (Join-Path $readerRoot 'src\Vocalizer.cs') (Join-Path $readerRoot 'src\Settings.cs') (Join-Path $PSScriptRoot 'StandaloneTests.cs') (Join-Path $PSScriptRoot 'RelocationProbe.cs')
 if($LASTEXITCODE -ne 0) {throw '迁移验证程序编译失败'}

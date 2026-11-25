@@ -67,10 +67,27 @@ OCR 测试在内存中绘制简单文字和图形，无需截图、外部样本�
 
 Python 和打包工具仅用于开发，最终用户运行随包 EXE 即可。第三方组件升级时同步更新版本、来源、许可证与文件清单。
 
+## 制作发行包
+
+先同步 `src/Program.cs` 和中英文 README 的版本号，并在 `docs/releases/v版本号.md` 中准备发行说明，然后执行：
+
+```powershell
+.\release.ps1
+.\tests\relocation.ps1 -SkipDesktopCapture -PackageArchive 'dist\本次输出目录\VoiceOverPP-v2.2.0-windows-x64.zip'
+```
+
+`release.ps1` 会重新编译主程序，按 Git 跟踪的运行文件白名单打包，逐项验证资源及 ZIP 内的 SHA-256。新修改的运行文件需先加入 Git；个人设置、日志、源码和测试数据不进入便携包。脚本只在本地工作，不提交代码或访问 GitHub。
+
+每次生成新的 `dist/` 子目录，保留便携 ZIP、`SHA256SUMS.txt`、中英文 `release-notes.md` 和 `package/VoiceOverPP/` 解压结构供试用，不覆盖或删除旧输出。目录已被 Git 忽略。包内的使用说明来自 `docs/portable-readme.txt`。
+
+带 `-PackageArchive` 的迁移测试会从实际 ZIP 解压，先校验资源，再验证十种声音、Tiny / Small OCR、Windows OCR、界面布局及启动清单；测试副本留在系统临时目录。发布前还需实际试用便携包的快捷键、框选和字幕功能。
+
+验收后提交本次源码与生成的主程序，将 `v版本号` 标签指向同一提交，推送分支及标签。建立 GitHub Release 草稿，填入发行说明，只上传 ZIP 和 `SHA256SUMS.txt` 两个附件，复核后发布。GitHub 会自动提供对应标签的源码下载。
+
 ## 代码与资源
 
 C# 源码保持 C# 5 语法。按 `.gitattributes` 保留行尾：C# 和 PowerShell 为 CRLF，Markdown 和普通 JSON 为 LF。OCR 运行资源按原始字节保留，避免换行转换破坏哈希。
 
 新测试使用通用或程序生成的输入。语音及 OCR 的结果应区分空内容、取消和真正失败；检查重复触发、迟到结果、恢复与显示坐标变化。
 
-版本号由 `VERSION.txt` 提供。版本调整后重新构建主程序，并执行资源校验及相关回归测试。
+程序版本号在 `src/Program.cs` 的 `AssemblyVersion` 属性中定义。版本调整时同步更新中英文 README，重新构建主程序，并执行资源校验及相关回归测试。
