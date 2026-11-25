@@ -49,7 +49,6 @@ Closing the window minimizes the application to the system tray. A single left-c
 | Pause / resume speech | CapsLock+Space |
 | Stop both speech and subtitle recognition completely | CapsLock+X |
 | Go to the previous / next sentence during manual reading | CapsLock+← / → |
-| Skip to the next recognized subtitle in subtitle mode | CapsLock+→ |
 | Toggle Caps Lock | Quickly double-tap CapsLock |
 
 For details, click **Keyboard help (按键帮助)** in the control panel or open the [offline keyboard guide](help/shortcuts.html) (in Chinese).

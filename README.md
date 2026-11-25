@@ -49,7 +49,6 @@ macOS 版本正在开发，敬请期待。
 | 暂停 / 继续语音 | CapsLock+空格 |
 | 彻底停止朗读和字幕识别 | CapsLock+X |
 | 手动朗读跳到上一句 / 下一句 | CapsLock+← / → |
-| 字幕模式跳到下一条已识别字幕 | CapsLock+→ |
 | 切换大小写 | 快速双击 CapsLock |
 
 
