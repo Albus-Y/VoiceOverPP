@@ -14,6 +14,8 @@
 | OCR 运行组件 | Python、ONNX Runtime、OpenCV、NumPy、Pillow 等 | 实际版本见 `ocr/versions.json`，各组件许可证及第三方声明见 `licenses/ocr` |
 | OCR 打包工具 | PyInstaller | GPL 及发行例外原文见 `licenses/ocr/pyinstaller`；运行软件无需安装打包工具 |
 | `resources/sonic/sonic.dll` | NVDA 配套 Sonic 变速库；上游 [waywardgeek/sonic](https://github.com/waywardgeek/sonic) | Apache-2.0，见 `licenses/Sonic-LICENSE.txt` |
+| macOS 原生功能 | Apple Vision、ScreenCaptureKit、系统语音合成 | 调用 macOS 系统框架和本机声音。 |
+| macOS 便携 OCR | Python 3.12、RapidOCR、ONNX Runtime、OpenCV、NumPy、Pillow 及其依赖 | 版本、文件校验值及许可证随应用保存在 `Contents/Resources/ocr/` 下的 `versions.json`、`manifest.json` 和 `licenses/`。 |
 
 Sonic 许可证取自 NVDA 参考源码固定的上游提交 `8694c596378c24e340c09ff2cd47c065494233f1`；此 DLL 没有可用版本元数据，不据此认定二进制对应某一具体提交。
 

@@ -2,11 +2,9 @@
 
 **简体中文** | [English](README.en.md)
 
-VoiceOver++ 是一款适用于 Windows 的离线文字朗读工具。选中文字即可朗读；无法选中的文字可以框选识别，也可以对固定区域或视频字幕进行识别和朗读。
+VoiceOver++ 是一款适用于 Windows 和 macOS 的离线文字朗读工具。选中文字即可朗读；无法选中的文字可以框选识别，也可以对固定区域或视频字幕进行识别和朗读。
 
 当前版本：**2.2.0**。
-
-macOS 版本正在开发，敬请期待。
 
 ## 功能
 
@@ -20,21 +18,31 @@ macOS 版本正在开发，敬请期待。
 
 ## 运行要求
 
+### Windows
+
 - 64 位 Windows 10 / 11，安装 .NET Framework 4.8。完整桌面捕获需要 Windows 10 1903 或更新版本。
 - 主程序为 x86，便携 OCR 组件为 x64；直接使用随包程序即可。
 - 无需安装 Python、CUDA 或 NVDA。语音及 Tiny / Small OCR 均在本地运行。
 - Windows OCR 使用系统已安装的识别语言；缺少语言时可选择 Tiny 或 Small。
 
+### macOS
+
+- Apple 芯片，macOS 14 或更高版本。
+
 ## 开始使用
 
-1. 保持文件夹结构完整，双击 `VoiceOver++.exe`，确认 Windows 管理员权限提示。
-2. 在其他应用中选中文字，按 **CapsLock+C** 复制并朗读。默认复制按键为 Ctrl+Insert，可在面板改为 Ctrl+C。
-3. 选不中的文字按 **CapsLock+S** 框选，松开鼠标后识别并朗读。
-4. 在面板调整声音、语速、音量和 OCR 引擎，点击“保存设置”保存。
+### Windows
 
-默认中文声音 Ting-Ting、2.0 倍速，英文声音 Samantha、1.0 倍速，音量 70，OCR 引擎为 Tiny。已有设置保持不变。
+1. 在 [v2.2.0 发布页](https://github.com/Albus-Y/VoiceOverPP/releases/tag/v2.2.0) 下载 `VoiceOverPP-v2.2.0-windows-x64.zip` 并完整解压。打开解压后的文件夹，双击 `VoiceOver++.exe`，确认 Windows 管理员权限提示。
+2. 在面板调整声音、语速、音量和 OCR 引擎，点击“保存设置”保存。
+3. 点击面板右上角按键帮助查看详细教程。
 
-关闭窗口会收起到托盘；左键单击托盘图标打开面板。完全退出时使用面板或托盘菜单的“退出”。更新程序前须完全退出。
+
+### macOS
+
+1. 在 [v2.2.0 发布页](https://github.com/Albus-Y/VoiceOverPP/releases/tag/v2.2.0) 下载 `VoiceOverPP-v2.2.0-macos-arm64.dmg`。双击打开磁盘映像，将窗口左侧的 `VoiceOver++` 拖到右侧的“应用程序”文件夹。
+2. 复制完成后，推出磁盘映像，再从“应用程序”打开 VoiceOver++。此版本使用开发证书签名，未经 Apple 公证。如果 macOS 提示无法验证开发者，请先确认文件来自上述发布页，再前往“系统设置 → 隐私与安全性”，点按“仍要打开”。[Apple 的操作说明](https://support.apple.com/zh-cn/102445)
+3. 在 VoiceOver++ 面板中分别申请“辅助功能”“输入监控”和“屏幕录制”权限。若系统要求重新启动，按 `⌘Q` 退出后再打开。面板显示三项均已授权后，即可正常使用。
 
 ## 快捷键
 

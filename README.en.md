@@ -2,11 +2,9 @@
 
 [简体中文](README.md) | **English**
 
-VoiceOver++ is an offline text-to-speech tool for Windows. Read selected text aloud, select a screen region to recognize text that cannot be selected directly, or recognize and read text in a fixed region or video subtitles.
+VoiceOver++ is an offline text-to-speech tool for Windows and macOS. Read selected text aloud, select a screen region to recognize text that cannot be selected directly, or recognize and read text in a fixed region or video subtitles.
 
 Current version: **2.2.0**.
-
-A macOS version is in development. Stay tuned.
 
 ## Features
 
@@ -20,21 +18,30 @@ A macOS version is in development. Stay tuned.
 
 ## Requirements
 
+### Windows
+
 - 64-bit Windows 10 or 11 with .NET Framework 4.8. Full-desktop capture requires Windows 10 version 1903 or later.
 - The main application is x86, and the portable OCR component is x64. Use the included executables directly.
 - No installation of Python, CUDA, or NVDA is required. Speech synthesis and Tiny / Small OCR run locally.
 - Windows OCR uses recognition languages installed on the system. If a required language is missing, select Tiny or Small.
 
+### macOS
+
+- A Mac with Apple silicon running macOS 14 or later.
+
 ## Getting started
 
-1. Keep the folder structure intact, double-click `VoiceOver++.exe`, and confirm the Windows administrator permission prompt.
-2. Select text in another application and press **CapsLock+C** to copy and read it aloud. The default copy shortcut is Ctrl+Insert; you can change it to Ctrl+C in the control panel.
-3. For text that cannot be selected directly, press **CapsLock+S** and select a screen region. Release the mouse button to recognize and read the text.
-4. Adjust voices, speech rates, volume, and the OCR engine in the control panel, then click **Save settings (保存设置)**.
+### Windows
 
-The defaults are Ting-Ting for Chinese at 2.0× speed, Samantha for English at 1.0× speed, volume 70, and the Tiny OCR engine. Existing settings are preserved.
+1. Download `VoiceOverPP-v2.2.0-windows-x64.zip` from the [v2.2.0 release page](https://github.com/Albus-Y/VoiceOverPP/releases/tag/v2.2.0) and extract the entire archive. Open the extracted folder, double-click `VoiceOver++.exe`, and approve the Windows administrator prompt.
+2. Adjust the voices, speech rates, volume, and OCR engine in the control panel, then click **Save settings (保存设置)**.
+3. Click **Keyboard help (按键帮助)** in the upper-right corner of the panel for the full guide.
 
-Closing the window minimizes the application to the system tray. A single left-click on the tray icon opens the control panel. To quit completely, use **Exit (退出)** in the panel or tray menu. Quit completely before updating the application.
+### macOS
+
+1. Download `VoiceOverPP-v2.2.0-macos-arm64.dmg` from the [v2.2.0 release page](https://github.com/Albus-Y/VoiceOverPP/releases/tag/v2.2.0). Double-click the disk image, then drag `VoiceOver++` on the left to the Applications folder on the right.
+2. Once the copy finishes, eject the disk image and open VoiceOver++ from Applications. This build is signed with a development certificate and has not been notarized by Apple. If macOS says it cannot verify the developer, first confirm that you downloaded the app from the release page above. Then go to **System Settings → Privacy & Security** and click **Open Anyway**. See [Apple’s instructions](https://support.apple.com/en-us/102445).
+3. In the VoiceOver++ control panel, request each of the three permissions: **Accessibility**, **Input Monitoring**, and **Screen Recording**. If macOS asks you to restart the app, press `⌘Q` to quit, then reopen it. Once the panel shows that all three permissions are granted, you can start using VoiceOver++.
 
 ## Keyboard shortcuts
 
